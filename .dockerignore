@@ -1,0 +1,6 @@
+# .git is deliberately NOT excluded: hatch-vcs derives the package version
+# from git tags, and naaulu/version.py is generated during the build.
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
